@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T22:11:42Z",
+  "generated_at": "2026-12-15T05:45:48Z",
   "totals": {
     "repos": {
       "public": 213,
-      "private": 71
+      "private": 86
     },
     "distinct_topics": 182,
     "ifrn": {
@@ -12,7 +12,7 @@
     },
     "without_topics": {
       "public": 36,
-      "private": 20
+      "private": 35
     }
   },
   "top_topics": [
@@ -112,6 +112,52 @@
         "private": 3
       },
       "top_topics": []
+    },
+    {
+      "org": "h5p-companion",
+      "repos": {
+        "public": 13,
+        "private": 15
+      },
+      "ifrn": {
+        "public": 13,
+        "private": 1
+      },
+      "archived": {
+        "public": 0,
+        "private": 0
+      },
+      "without_topics": {
+        "public": 0,
+        "private": 14
+      },
+      "top_topics": [
+        {
+          "name": "ifrn",
+          "public": 13,
+          "private": 1
+        },
+        {
+          "name": "h5p",
+          "public": 12,
+          "private": 0
+        },
+        {
+          "name": "h5p-library",
+          "public": 10,
+          "private": 0
+        },
+        {
+          "name": "documentation",
+          "public": 2,
+          "private": 0
+        },
+        {
+          "name": "moodle",
+          "public": 1,
+          "private": 0
+        }
+      ]
     },
     {
       "org": "cte-zl-ifrn",
@@ -339,52 +385,6 @@
         {
           "name": "integration",
           "public": 7,
-          "private": 0
-        }
-      ]
-    },
-    {
-      "org": "h5p-companion",
-      "repos": {
-        "public": 13,
-        "private": 1
-      },
-      "ifrn": {
-        "public": 13,
-        "private": 1
-      },
-      "archived": {
-        "public": 0,
-        "private": 0
-      },
-      "without_topics": {
-        "public": 0,
-        "private": 0
-      },
-      "top_topics": [
-        {
-          "name": "ifrn",
-          "public": 13,
-          "private": 1
-        },
-        {
-          "name": "h5p",
-          "public": 12,
-          "private": 0
-        },
-        {
-          "name": "h5p-library",
-          "public": 10,
-          "private": 0
-        },
-        {
-          "name": "documentation",
-          "public": 2,
-          "private": 0
-        },
-        {
-          "name": "moodle",
-          "public": 1,
           "private": 0
         }
       ]
@@ -824,6 +824,52 @@
       ]
     },
     {
+      "org": "suap-companion",
+      "repos": {
+        "public": 5,
+        "private": 2
+      },
+      "ifrn": {
+        "public": 5,
+        "private": 1
+      },
+      "archived": {
+        "public": 0,
+        "private": 0
+      },
+      "without_topics": {
+        "public": 0,
+        "private": 1
+      },
+      "top_topics": [
+        {
+          "name": "ifrn",
+          "public": 5,
+          "private": 1
+        },
+        {
+          "name": "unofficial",
+          "public": 5,
+          "private": 1
+        },
+        {
+          "name": "suap",
+          "public": 4,
+          "private": 0
+        },
+        {
+          "name": "rust",
+          "public": 3,
+          "private": 0
+        },
+        {
+          "name": "rust-cli",
+          "public": 2,
+          "private": 0
+        }
+      ]
+    },
+    {
       "org": "suap-moodletheme-suite",
       "repos": {
         "public": 6,
@@ -864,52 +910,6 @@
         },
         {
           "name": "suap",
-          "public": 2,
-          "private": 0
-        }
-      ]
-    },
-    {
-      "org": "suap-companion",
-      "repos": {
-        "public": 5,
-        "private": 1
-      },
-      "ifrn": {
-        "public": 5,
-        "private": 1
-      },
-      "archived": {
-        "public": 0,
-        "private": 0
-      },
-      "without_topics": {
-        "public": 0,
-        "private": 0
-      },
-      "top_topics": [
-        {
-          "name": "ifrn",
-          "public": 5,
-          "private": 1
-        },
-        {
-          "name": "unofficial",
-          "public": 5,
-          "private": 1
-        },
-        {
-          "name": "suap",
-          "public": 4,
-          "private": 0
-        },
-        {
-          "name": "rust",
-          "public": 3,
-          "private": 0
-        },
-        {
-          "name": "rust-cli",
           "public": 2,
           "private": 0
         }
@@ -1119,17 +1119,17 @@
           "private": 0
         },
         {
+          "name": "mobile-app",
+          "public": 1,
+          "private": 0
+        },
+        {
           "name": "wordpress",
           "public": 1,
           "private": 0
         },
         {
           "name": "wordpress-plugin",
-          "public": 1,
-          "private": 0
-        },
-        {
-          "name": "mobile-app",
           "public": 1,
           "private": 0
         },
